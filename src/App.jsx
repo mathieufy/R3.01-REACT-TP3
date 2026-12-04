@@ -1,6 +1,7 @@
 import Salut from "./components/Salut.jsx";
 import Carte from "./components/Carte.jsx"
 import FicheMembre from "./components/FicheMembre.jsx";
+import ListeMembres from "./components/ListeMembres.jsx";
 
 export default function App({}) {
     return (
@@ -22,6 +23,8 @@ export default function App({}) {
                                  email: "john@doe.com"
                              }
                          }/>
+
+            <ListeMembres membres = {members} />
 
         </div>
     )
